@@ -14,18 +14,7 @@ This creates a "silo" effect:
 * **Mathematicians** solve elegant equations ($Ax=b$) in Python/MATLAB but cannot touch the physical world.
 * **Embedded Engineers** optimize C++ code for low-level chips but struggle to implement heavy math due to hardware constraints.
 
-```
-@software{BangsaenAI_Antman_Atomic_2025,
-  author = {Tanet, The Father},
-  title = {{Democratizing Nonlinear Control: A Hierarchical Split-Brain Architecture for Hard Real-Time Chaos Synchronization on Low-Cost Silicon}},
-  year = {2025},
-  month = dec,
-  version = {1.0.0},
-  publisher = {Bangsaen AI Labs},
-  url = {https://github.com/bangsaenai/Antman-Atomic-Chaos-Control},
-  note = {The Antman-Atomic Paradigm: Breaking the latency barrier of commodity silicon}
-}
-```
+
 
 This paper introduces the **"Antman-Atomic Paradigm,"** a hierarchical architecture that shatters this barrier. We prove that by decoupling "Intelligence" from "Actuation," we can execute complex Chaos Theory algorithms on a commodity $2 ESP8266 microcontroller with zero perceptible latency.
 
@@ -110,5 +99,17 @@ This is not just a technical workaround; it is a fundamental shift in how we app
 
 
 ---
+```
+@software{BangsaenAI_Antman_Atomic_2025,
+  author = {Tanet, The Father},
+  title = {{Democratizing Nonlinear Control: A Hierarchical Split-Brain Architecture for Hard Real-Time Chaos Synchronization on Low-Cost Silicon}},
+  year = {2025},
+  month = dec,
+  version = {1.0.0},
+  publisher = {Bangsaen AI Labs},
+  url = {https://github.com/bangsaenai/Antman-Atomic-Chaos-Control},
+  note = {The Antman-Atomic Paradigm: Breaking the latency barrier of commodity silicon}
+}
+```
 
 *© 2025 Bangsaen AI Labs. All rights reserved. Code structure available on GitHub.*
